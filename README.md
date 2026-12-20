@@ -1,5 +1,11 @@
 # pdf-quiz-generator
 
+<!-- orunbase:about:start -->
+> **An [Orunbase](https://orunbase.com) baseline.** Orunbase is the foundation for your software factory. Each baseline is a well-architected starting point for one stack and its business logic. Its standards, guardrails and pipelines are written down as intent with [orun](https://github.com/sourceplane/orun), platform discipline as code. Coding agents do their best work with full context and clear guardrails, so here they get both and move freely within your platform's standards.
+>
+> **[Build pdf-quiz-generator on Orunbase →](https://orunbase.com/baselines/pdf-quiz-generator/)** · [Browse all baselines](https://orunbase.com/baselines/) · [orun docs](https://orun.dev/)
+<!-- orunbase:about:end -->
+
 Vercel's [PDF to Quiz Generator](https://github.com/vercel-labs/ai-sdk-preview-pdf-support)
 — the AI SDK's PDF example: upload a PDF and get a four-question
 multiple-choice quiz about it, each question shown as it streams in, then the
